@@ -16,9 +16,15 @@ The objective is to establish a strong foundation before moving into website des
 
 📂 Files & Structure
 ```
-01-Fundamentals/
-│
-├── README.md
+├── 01-Fundamentals/
+│   ├── 01-introduction-to-webflow.md
+│   ├── 02-understanding-webflow-designer.md
+│   ├── 03-webflow-elements-and-box-model.md
+│   ├── 04-webflow-classes-selectors-and-styling.md
+│   ├── 05-webflow-units-sizing-and-spacing.md
+│   ├── 06-webflow-positioning-and-layout.md
+│   ├── README.md
+│   └── ...
 │
 └── 01-introduction-to-webflow.md
 ```

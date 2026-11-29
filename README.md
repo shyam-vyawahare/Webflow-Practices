@@ -4,7 +4,7 @@ A hands-on repository documenting my journey of learning, exploring, and masteri
 
 The repository focuses on practical implementation, structured exercises, CMS management, responsive design, interactions, and real-world website development.
 
-Latest updated on 28th November 2026
+Latest updated on 29th November 2026
 
 ## 🎯 Learning Objectives
 
@@ -38,6 +38,7 @@ Webflow-Practices/
 │   ├── 03-webflow-elements-and-box-model.md
 │   ├── 04-webflow-classes-selectors-and-styling.md
 │   ├── 05-webflow-units-sizing-and-spacing.md
+│   ├── 06-webflow-positioning-and-layout.md
 │   ├── README.md
 │   └── ...
 │

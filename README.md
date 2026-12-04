@@ -46,6 +46,7 @@ Webflow-Practices/
 │   └── ...
 │
 ├── 02-Designer-and-Layouts/
+│   ├── 01-designer-workspace-and-canvas.md
 │   ├── README.md
 │   └── ...
 │

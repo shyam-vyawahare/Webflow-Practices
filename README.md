@@ -4,7 +4,7 @@ A hands-on repository documenting my journey of learning, exploring, and masteri
 
 The repository focuses on practical implementation, structured exercises, CMS management, responsive design, interactions, and real-world website development.
 
-Latest updated on 19th December 2026
+Latest updated on 20th December 2026
 
 ## 🎯 Learning Objectives
 
@@ -65,6 +65,7 @@ Webflow-Practices/
 │   ├── 03-mobile-first-vs-desktop-first.md
 │   ├── 04-responsive-containers-and-layouts.md
 │   ├── 05-responsive-typography-and-spacing.md
+│   ├── 06-responsive-images-and-media.md
 │   ├── README.md
 │   └── ...
 │

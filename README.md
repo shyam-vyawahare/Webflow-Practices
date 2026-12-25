@@ -74,6 +74,7 @@ Webflow-Practices/
 │
 ├── 04-CMS-Collections/
 │   ├── 01-introduction-to-webflow-cms.md
+│   ├── 02-understanding-cms-collections-and-fields.md
 │   └── ...
 │
 ├── 05-Components-and-Design-Systems/

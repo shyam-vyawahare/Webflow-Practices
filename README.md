@@ -4,7 +4,7 @@ A hands-on repository documenting my journey of learning, exploring, and masteri
 
 The repository focuses on practical implementation, structured exercises, CMS management, responsive design, interactions, and real-world website development.
 
-Latest updated on 1st January 2027
+Latest updated on 2nd January 2027
 
 ## 🎯 Learning Objectives
 
@@ -83,6 +83,7 @@ Webflow-Practices/
 │   ├── 07-cms-filters-sorting-and-pagination.md
 │   ├── 08-nested-collection-lists.md
 │   ├── 09-cms-seo-and-content-management.md
+│   ├── 10-practical-cms-driven-website-project.md
 │   └── ...
 │
 ├── 05-Components-and-Design-Systems/
